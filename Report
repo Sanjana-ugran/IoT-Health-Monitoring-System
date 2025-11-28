@@ -1,0 +1,3 @@
+IoT-Based Health Monitoring System
+
+A simple Arduino + IoT based project to continuously monitor heart rate and body temperature, and send data to the cloud using an ESP8266 WiFi module.
